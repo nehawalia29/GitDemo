@@ -23,4 +23,17 @@ git config --global user.email "nehaawaliaa@gmail.com"
 git config --global color.ui auto
 
 Mandatory Commands
-git init
+>> git init
+>> git remote add origin https://github.com/nehawalia29/GitDemo.git
+
+
+git pull origin main
+git status
+
+git add .
+git status
+git commit -m "Commit Message"
+git push
+
+create a new branch
+git checkout -b "BranchName"
